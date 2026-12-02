@@ -1,3 +1,20 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ROS 2 build files
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# Certificates and secrets
 certs/*.pem
+.env
+.env.*
